@@ -1,0 +1,12 @@
+
+.venv/
+venv/
+.idea/
+__pycache__/
+*.pyc
+
+known_faces/*
+!known_faces/.gitkeep
+
+.env
+
